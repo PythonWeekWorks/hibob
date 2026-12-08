@@ -6,7 +6,7 @@ program prints and tries to explain what is wrong.
 
 Run the tests from the exercise folder with:
 
-    python test_hibob.py
+    python check_hibob.py
 """
 
 import os

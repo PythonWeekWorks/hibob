@@ -27,7 +27,7 @@ During the first session
 Test your program from the exercise folder with:
 
 ```bash
-python test_hibob.py
+python check_hibob.py
 ```
 
 (use `python3` instead of `python` if that is how you run Python on your computer).
